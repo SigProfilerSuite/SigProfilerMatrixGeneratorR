@@ -1,3 +1,9 @@
+⚠️ **DEPRECATION NOTICE** ⚠️
+This repository is deprecated and no longer maintained as of v1.3.6. Its functionality is maintained in the Python version [SigProfilerMatrixGenerator](https://github.com/SigProfilerSuite/SigProfilerMatrixGenerator).
+<hr>
+<br>
+
+
 [![Docs](https://img.shields.io/badge/docs-latest-blue.svg)](https://osf.io/s93d5/wiki/home/) [![License](https://img.shields.io/badge/License-BSD\%202--Clause-orange.svg)](https://opensource.org/licenses/BSD-2-Clause) [![Build Status](https://travis-ci.com/AlexandrovLab/SigProfilerMatrixGeneratorR.svg?branch=master)](https://travis-ci.com/AlexandrovLab/SigProfilerMatrixGeneratorR)
 
 # SigProfilerMatrixGeneratorR
