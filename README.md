@@ -76,7 +76,7 @@ This will install the human 37 assembly as a reference genome.
 ****SBS/DBS/ID****
 ```R
 >> library("SigProfilerMatrixGeneratorR")
->> matrices <- SigProfilerMatrixGeneratorR("test_SBS", "GRCh37", "[path_to_repo]/test_data/SBS", plot=T, exome=F, bed_file=NULL, chrom_based=F, tsb_stat=False, seqInfo=False, cushion=100)
+>> matrices <- SigProfilerMatrixGeneratorR("test_SBS", "GRCh37", "[path_to_repo]/test_data/SBS", plot=T, exome=F, bed_file=NULL, chrom_based=F, tsb_stat=FALSE, seqInfo=FALSE, cushion=100)
 ```
 
   The layout of the required parameters are as follows:
