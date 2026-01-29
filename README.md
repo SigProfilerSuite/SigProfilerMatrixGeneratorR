@@ -1,3 +1,9 @@
+⚠️ **DEPRECATION NOTICE** ⚠️
+This repository is deprecated and no longer maintained as of v1.3.6. Its functionality is maintained in the Python version [SigProfilerMatrixGenerator](https://github.com/SigProfilerSuite/SigProfilerMatrixGenerator).
+<hr>
+<br>
+
+
 [![Docs](https://img.shields.io/badge/docs-latest-blue.svg)](https://osf.io/s93d5/wiki/home/) [![License](https://img.shields.io/badge/License-BSD\%202--Clause-orange.svg)](https://opensource.org/licenses/BSD-2-Clause) [![Build Status](https://travis-ci.com/AlexandrovLab/SigProfilerMatrixGeneratorR.svg?branch=master)](https://travis-ci.com/AlexandrovLab/SigProfilerMatrixGeneratorR)
 
 # SigProfilerMatrixGeneratorR
@@ -76,7 +82,7 @@ This will install the human 37 assembly as a reference genome.
 ****SBS/DBS/ID****
 ```R
 >> library("SigProfilerMatrixGeneratorR")
->> matrices <- SigProfilerMatrixGeneratorR("test_SBS", "GRCh37", "[path_to_repo]/test_data/SBS", plot=T, exome=F, bed_file=NULL, chrom_based=F, tsb_stat=False, seqInfo=False, cushion=100)
+>> matrices <- SigProfilerMatrixGeneratorR("test_SBS", "GRCh37", "[path_to_repo]/test_data/SBS", plot=T, exome=F, bed_file=NULL, chrom_based=F, tsb_stat=FALSE, seqInfo=FALSE, cushion=100)
 ```
 
   The layout of the required parameters are as follows:

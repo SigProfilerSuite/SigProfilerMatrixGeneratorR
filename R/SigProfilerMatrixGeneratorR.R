@@ -25,6 +25,7 @@ SigProfilerMatrixGeneratorR <- function(project, genome, matrix_path, exome=F, b
 
 #' @export CNVMatrixGenerator
 CNVMatrixGenerator <- function(file_type, input_file, project, output_path) {
+  sys <- reticulate::import("sys")
   cnv <- reticulate::import("SigProfilerMatrixGenerator.scripts.CNVMatrixGenerator")
   cnv_matrices <- cnv$generateCNVMatrix(file_type, input_file, project, output_path)
   sys$stdout$flush()
@@ -34,6 +35,7 @@ CNVMatrixGenerator <- function(file_type, input_file, project, output_path) {
 
 #' @export SVMatrixGenerator
 SVMatrixGenerator <- function(input_dir, project, output_dir) {
+   sys <- reticulate::import("sys")
    sv <- reticulate::import("SigProfilerMatrixGenerator.scripts.SVMatrixGenerator")
    sv_matrices <- sv$generateSVMatrix(input_dir, project, output_dir)
    sys$stdout$flush()
